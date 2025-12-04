@@ -1,0 +1,47 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="29.2.3">
+  <diagram name="Page-1" id="4btt2KFfvvmKx-VFjAvo">
+    <mxGraphModel dx="786" dy="451" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Y9R3VOWX3PV77MY1RR8i-4" edge="1" parent="1" source="Y9R3VOWX3PV77MY1RR8i-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Y9R3VOWX3PV77MY1RR8i-10">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="320" y="360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Y9R3VOWX3PV77MY1RR8i-9" edge="1" parent="1" source="Y9R3VOWX3PV77MY1RR8i-1" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="Y9R3VOWX3PV77MY1RR8i-8" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Y9R3VOWX3PV77MY1RR8i-1" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="Trappe fermée&amp;nbsp;&lt;div&gt;LED rouge allumée&amp;nbsp;&lt;/div&gt;&lt;div&gt;LED vert éteint&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="90" width="240" x="200" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="Y9R3VOWX3PV77MY1RR8i-7" edge="1" parent="1" source="Y9R3VOWX3PV77MY1RR8i-5" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" target="Y9R3VOWX3PV77MY1RR8i-1" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Y9R3VOWX3PV77MY1RR8i-5" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Mise sous tension de la carte&amp;nbsp;" vertex="1">
+          <mxGeometry height="60" width="120" x="260" as="geometry" />
+        </mxCell>
+        <mxCell id="Y9R3VOWX3PV77MY1RR8i-11" edge="1" parent="1" source="Y9R3VOWX3PV77MY1RR8i-8" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" target="Y9R3VOWX3PV77MY1RR8i-10">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="160" y="300" as="sourcePoint" />
+            <mxPoint x="100" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Y9R3VOWX3PV77MY1RR8i-8" parent="1" style="whiteSpace=wrap;html=1;" value="Mouvement détectée&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;ou&amp;nbsp;&lt;/span&gt;&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;BP appuyé&amp;nbsp;&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="40" y="220" as="geometry" />
+        </mxCell>
+        <mxCell id="Y9R3VOWX3PV77MY1RR8i-13" edge="1" parent="1" source="Y9R3VOWX3PV77MY1RR8i-10" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="540" y="370" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Y9R3VOWX3PV77MY1RR8i-10" parent="1" style="rhombus;whiteSpace=wrap;html=1;" value="Trappe ouverte&amp;nbsp;&lt;div&gt;LED rouge éteint&lt;/div&gt;&lt;div&gt;LED vert allumée&amp;nbsp;&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="120" width="150" x="245" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="Y9R3VOWX3PV77MY1RR8i-12" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="Aucun mouvement&amp;nbsp;&lt;div&gt;ou&lt;/div&gt;&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;pas de BP pas appuyé&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="60" width="120" x="480" y="220" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
